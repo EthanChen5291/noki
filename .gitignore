@@ -20,3 +20,7 @@ assets/scores.json
 .vscode/
 .idea/
 .claude/
+
+# Songs players import in-game (keep third-party music out of the repo)
+assets/audios/custom/*
+!assets/audios/custom/.gitkeep

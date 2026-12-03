@@ -51,20 +51,18 @@ def _show_loading_screen(screen, clock, duration=0.35):
 CANON_PATH = "assets/audios/canon/"
 CUSTOM_PATH = "assets/audios/custom/"
 SONG_NAMES = [
-    "Scorpion.mp3",
-    "Playful Massacre.mp3", 
-    "Decisive Battle.mp3", 
-    "Takedown - Huntrix.mp3", 
-    "Glitch in your Heart.mp3", 
-    "Disturbing the Peace.mp3", 
-    "Catch Catch.mp3", 
-    "Toby Fox - Finale.mp3",
-    "ICARIUS.mp3",
+    # Original Noki soundtrack, plus one CC-BY track (see README credits)
+    "ramjam.wav",
+    "fake.wav",
+    "heart me.wav",
+    "heart me too.wav",
+    "empty space.wav",
+    "last meow.wav",
+    "strange uwa.wav",
+    "bamsam.wav",
+    "jester.wav",
+    "final fight.wav",
     "Fluffing A Duck.mp3",
-    "Malo Kart.mp3",
-    "tidalwave.mp3",
-    "hustle.mp3",
-    "what is love?.mp3"
 ]
 
 WORD_BANK_1 = ["cat", "test", "me", "rhythm", "beat", "fish", "moon", "derp", "noki", "yeah"]
